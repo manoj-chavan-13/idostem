@@ -1,5 +1,5 @@
 import { useEffect } from 'react'
-import { Navigate, Route, Routes, useLocation } from 'react-router-dom'
+import { Link, Navigate, Route, Routes, useLocation } from 'react-router-dom'
 import { Progress } from './Extra'
 import Footer from './Footer'
 import Intro from './Intro'
@@ -76,6 +76,10 @@ export default function App() {
         <AppRoutes />
       </main>
       <Footer />
+      <div className="m-dock">
+        <a href="tel:+919130918799">Call us</a>
+        <Link to="/contact">Book a free demo</Link>
+      </div>
     </div>
   )
 }

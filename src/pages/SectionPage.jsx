@@ -137,7 +137,7 @@ export default function SectionPage({ id }) {
       <Content />
       <nav
         aria-label={`More in ${group}`}
-        className="mx-auto grid max-w-7xl gap-3 px-5 py-16 md:grid-cols-3"
+        className="m-related mx-auto grid max-w-7xl gap-3 px-5 py-16 md:grid-cols-3"
       >
         {relatedPages.map(([label, path]) => (
           <Link

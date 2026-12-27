@@ -15,7 +15,7 @@ const art = {
 }
 export default function Banner({ crumb, word, title, text }) {
   return (
-    <div className="px-3 md:px-5">
+    <div className="m-banner px-3 md:px-5">
       <div className="relative flex min-h-[28rem] items-end overflow-hidden rounded-[2.5rem] bg-[linear-gradient(110deg,#0f1b33_10%,#173ca8_60%,#3b73f0)] text-white">
         <div aria-hidden className="grid-bg absolute inset-0" />
         <svg
@@ -65,7 +65,7 @@ export default function Banner({ crumb, word, title, text }) {
           <h1 className="text-4xl leading-tight md:text-7xl">{title}</h1>
           <p className="mt-5 max-w-xl text-lg text-white/75">{text}</p>
         </div>
-        <div className="absolute bottom-0 right-10 flex gap-3 rounded-t-3xl bg-white px-8 py-4 text-sm text-ink before:absolute before:-left-6 before:bottom-0 before:size-6 before:bg-[radial-gradient(circle_at_0_0,transparent_1.5rem,#fff_1.5rem)] after:absolute after:-right-6 after:bottom-0 after:size-6 after:bg-[radial-gradient(circle_at_100%_0,transparent_1.5rem,#fff_1.5rem)]">
+        <div className="m-crumb absolute bottom-0 right-10 flex gap-3 rounded-t-3xl bg-white px-8 py-4 text-sm text-ink before:absolute before:-left-6 before:bottom-0 before:size-6 before:bg-[radial-gradient(circle_at_0_0,transparent_1.5rem,#fff_1.5rem)] after:absolute after:-right-6 after:bottom-0 after:size-6 after:bg-[radial-gradient(circle_at_100%_0,transparent_1.5rem,#fff_1.5rem)]">
           <Link
             to="/"
             className="underline decoration-brand underline-offset-4"

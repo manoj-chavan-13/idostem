@@ -37,7 +37,7 @@ export function Hero() {
     />
   )
   return (
-    <section className="relative -mt-20 overflow-hidden pt-36 text-center">
+    <section className="m-hero relative -mt-20 overflow-hidden pt-36 text-center">
       <div aria-hidden className="ribs" />
       <div className="relative px-5">
         <h1 className="mx-auto max-w-6xl text-5xl font-semibold leading-[1.1] tracking-tight md:text-8xl">
@@ -134,7 +134,7 @@ export function Programs() {
         t="Educational programs"
         s="Three connected parts: a space to build, a mentor to guide and a stage to present."
       />
-      <div className="stag grid gap-5 lg:grid-cols-3">
+      <div className="m-swipe stag grid gap-5 lg:grid-cols-3">
         {[
           [
             'School innovation lab',
@@ -205,7 +205,7 @@ export function Materials() {
         t="Academic learning materials"
         s="Books and resources that connect what students read with what they build."
       />
-      <div className="stag grid gap-4 md:grid-cols-3">
+      <div className="m-materials stag grid gap-4 md:grid-cols-3">
         {[
           [
             'Grade-wise books',
@@ -313,7 +313,7 @@ export function Projects() {
         {builds.map(([t, p, d, s], i) => (
           <article
             key={t}
-            className={`sticky grid gap-6 rounded-[2rem] border p-6 shadow-2xl md:grid-cols-[1fr_1fr_18rem] ${['bg-white', 'bg-tint', 'bg-ink text-white', 'bg-white', 'bg-brand text-white'][i]} ${i % 2 ? 'md:rotate-1' : 'md:-rotate-1'}`}
+            className={`m-build sticky grid gap-6 rounded-[2rem] border p-6 shadow-2xl md:grid-cols-[1fr_1fr_18rem] ${['bg-white', 'bg-tint', 'bg-ink text-white', 'bg-white', 'bg-brand text-white'][i]} ${i % 2 ? 'md:rotate-1' : 'md:-rotate-1'}`}
             style={{ top: 100 + i * 14 }}
           >
             <div>
@@ -356,8 +356,8 @@ export function Explorer() {
         <h2 className="mb-12 text-5xl font-semibold md:text-7xl">
           Explore what students build
         </h2>
-        <div className="grid gap-8 lg:grid-cols-2">
-          <div className="stag grid gap-3 sm:grid-cols-2">
+        <div className="m-explore grid gap-8 lg:grid-cols-2">
+          <div className="m-chips stag grid gap-3 sm:grid-cols-2">
             {all.map(([t], k) => (
               <button
                 key={t}

@@ -149,7 +149,7 @@ export function TrainersSection() {
 export function MethodologySection() {
   return (
     <ContentSection id="methodology" title="Teaching methodology">
-      <ol className="grid gap-3 rounded-[2rem] bg-mist p-3 md:grid-cols-5">
+      <ol className="m-swipe grid gap-3 rounded-[2rem] bg-mist p-3 md:grid-cols-5">
         {steps.map(([title, description], index) => (
           <li
             key={title}
@@ -174,7 +174,7 @@ export function AchievementsSection() {
 
   return (
     <ContentSection id="achievements" title="Milestones and DPIIT recognition">
-      <div className="grid gap-8 text-center md:grid-cols-3">
+      <div className="m-miles grid gap-8 text-center md:grid-cols-3">
         {milestones.map(([date, milestone]) => (
           <div key={date}>
             <b className="text-5xl">↑ {date}</b>

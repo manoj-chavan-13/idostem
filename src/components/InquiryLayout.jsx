@@ -27,7 +27,7 @@ export default function InquiryLayout({
   return (
     <>
       <Banner crumb={title} word={word} title={title} text={text} />
-      <div className="mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-2 lg:gap-20">
+      <div className="m-inquiry mx-auto grid max-w-7xl gap-12 px-5 py-20 lg:grid-cols-2 lg:gap-20">
         <div>
           <p className="font-semibold text-brand">Get in touch</p>
           <h2 className="mt-4 max-w-lg text-4xl leading-tight md:text-5xl">

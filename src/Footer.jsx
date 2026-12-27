@@ -1,20 +1,28 @@
 import { menu } from './data'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import Logo from './Logo'
-const Col = ({ t, l }) => (
-  <div>
-    <h3 className="mb-4 text-sm">{t}</h3>
-    <ul className="space-y-3 text-sm text-slate-500">
-      {l.map(([n, h]) => (
-        <li key={n}>
-          <Link to={h} className="transition hover:text-brand">
-            {n}
-          </Link>
-        </li>
-      ))}
-    </ul>
-  </div>
-)
+const Col = ({ t, l }) => {
+  const [open, setOpen] = useState(false)
+  return (
+    <div className="m-col" data-open={open || undefined}>
+      <h3 className="mb-4 text-sm">
+        <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>
+          {t}
+        </button>
+      </h3>
+      <ul className="space-y-3 text-sm text-slate-500">
+        {l.map(([n, h]) => (
+          <li key={n}>
+            <Link to={h} className="transition hover:text-brand">
+              {n}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  )
+}
 const tiles = [
   ['left-[7%] top-12 -rotate-6', 'M5 9h14v10H5zM12 9V5M9 14h.01M15 14h.01'],
   [
@@ -29,7 +37,7 @@ const tiles = [
 ]
 export default function Footer() {
   return (
-    <footer className="bg-white text-ink">
+    <footer className="m-footer bg-white text-ink">
       <div className="mx-auto max-w-7xl px-5 pt-16">
         <div className="relative overflow-hidden rounded-[2.5rem] bg-[radial-gradient(ellipse_at_top,#3b73f0,#1f4fd6_45%,#0f1b33)] px-6 py-20 text-center text-white shadow-2xl shadow-brand/30">
           <i
@@ -84,7 +92,7 @@ export default function Footer() {
             Robotics and STEM education for schools
           </p>
         </div>
-        <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
+        <div className="m-foot grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr_1fr]">
           <div>
             <h3 className="mb-4 text-sm">Reach out to us</h3>
             <a

@@ -89,7 +89,7 @@ export default function EventsPage() {
           </div>
         </article>
 
-        <ul className="stag mt-5 grid gap-5">
+        <ul className="m-events stag mt-5 grid gap-5">
           {others.map((item) => (
             <li key={item.title} className="grid items-center gap-5 rounded-[2rem] border bg-white p-8 shadow-lg transition duration-500 hover:-translate-y-2 hover:shadow-2xl md:grid-cols-[8rem_1fr_auto]">
               <p className="text-slate-500"><b className="block text-5xl text-brand">{item.day}</b>{item.month} {item.year}</p>
@@ -109,7 +109,7 @@ export default function EventsPage() {
       <section className="reveal bg-mist px-5 py-24">
         <div className="mx-auto max-w-7xl">
           <Head t="Past events" s="What students and teachers have been building." />
-          <div className="stag grid gap-5 lg:grid-cols-4">
+          <div className="m-swipe stag grid gap-5 lg:grid-cols-4">
             <article className="relative min-h-[28rem] overflow-hidden rounded-[2rem] text-white lg:col-span-2">
               <img src={stock.kids} alt="" className="absolute size-full object-cover" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink via-ink/90 to-transparent p-8 pt-32">

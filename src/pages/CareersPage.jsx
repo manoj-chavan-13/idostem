@@ -47,7 +47,7 @@ export default function CareersPage() {
             View open roles
           </button>
         </div>
-        <div className="mt-16 grid gap-3 md:h-[36rem] md:grid-cols-12 md:grid-rows-2">
+        <div className="m-mosaic mt-16 grid gap-3 md:h-[36rem] md:grid-cols-12 md:grid-rows-2">
           <img src={stock.team} alt="" className="h-80 w-full rounded-3xl object-cover md:col-span-7 md:row-span-2 md:h-full" />
           <img src={stock.robot} alt="" className="h-64 w-full rounded-3xl object-cover md:col-span-5 md:h-full" />
           <img src={stock.kids} alt="" className="h-64 w-full rounded-3xl object-cover md:col-span-5 md:h-full" />
@@ -58,7 +58,7 @@ export default function CareersPage() {
         <h2 className="self-start text-4xl md:text-5xl lg:sticky lg:top-32">How we work</h2>
         <div>
           {principles.map(([title, text]) => (
-            <div key={title} className="border-t border-ink/20 py-7">
+            <div key={title} className="m-principle border-t border-ink/20 py-7">
               <h3 className="text-2xl">{title}</h3>
               <p className="mt-3 max-w-lg text-base text-slate-600">{text}</p>
             </div>
@@ -101,7 +101,7 @@ export default function CareersPage() {
 
       <section className="mx-auto max-w-7xl px-6 py-20">
         <h2 className="text-4xl md:text-5xl">From application to offer</h2>
-        <ol className="mt-14 grid border-t border-ink/20 md:grid-cols-4">
+        <ol className="m-timeline mt-14 grid border-t border-ink/20 md:grid-cols-4">
           {process.map((step, i) => (
             <li key={step} className="relative pt-8 pr-6 pb-6 before:absolute before:-top-1.5 before:left-0 before:size-3 before:rounded-full before:bg-accent">
               <span className="text-slate-500">Step {i + 1}</span>

@@ -156,7 +156,7 @@ export function Compare() {
           agreed with each school in the MoU.
         </p>
       </div>
-      <div className="mt-10 grid border-b md:grid-cols-3">
+      <div className="m-tabs mt-10 grid border-b md:grid-cols-3">
         {models.map(([n, b], i) => (
           <button
             key={n}
